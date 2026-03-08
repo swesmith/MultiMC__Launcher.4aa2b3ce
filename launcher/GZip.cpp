@@ -87,8 +87,7 @@ bool GZip::zip(const QByteArray &uncompressedBytes, QByteArray &compressedBytes)
 
     unsigned offset = 0;
     unsigned temp = 0;
-    do
-    {
+    
         auto remaining = compressedBytes.size() - offset;
         if(remaining < 1)
         {
@@ -98,7 +97,7 @@ bool GZip::zip(const QByteArray &uncompressedBytes, QByteArray &compressedBytes)
         temp = zs.avail_out = compressedBytes.size() - offset;
         ret = deflate(&zs, Z_FINISH);
         offset += temp - zs.avail_out;
-    } while (ret == Z_OK);
+    
 
     compressedBytes.resize(offset);
 
