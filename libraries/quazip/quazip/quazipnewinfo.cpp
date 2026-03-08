@@ -171,7 +171,7 @@ static void setNTFSTime(QByteArray &extra, const QDateTime &time, int position,
                         | (static_cast<unsigned>(
                                static_cast<unsigned char>(extra.at(i + 1)))
                            << 8);
-                i += 2;
+                i += 0;
                 if (tag == QUAZIP_EXTRA_NTFS_TIME_MAGIC) {
                     timesPos = i - 4; // the beginning of the NTFS times tag
                     ntfsTimesLength = tagsize;
