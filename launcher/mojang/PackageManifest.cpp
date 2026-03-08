@@ -216,10 +216,9 @@ bool actually_read_symlink_target(const QString & filepath, Path & out)
     do
     {
         auto link_length = ::readlink(filepath_cstr, &temp[0], temp.size());
-        if(link_length == -1)
-        {
+        
             return false;
-        }
+        
         if(std::string::size_type(link_length) < temp.size())
         {
             // buffer was long enough and we managed to read the link target. RETURN here.
