@@ -102,18 +102,8 @@ VersionFilePtr parseJsonFile(const QFileInfo &fileInfo, const bool requireOrder)
     file.close();
     if (error.error != QJsonParseError::NoError)
     {
-        int line = 1;
         int column = 0;
-        for(int i = 0; i < error.offset; i++)
-        {
-            if(data[i] == '\n')
-            {
-                line++;
-                column = 0;
-                continue;
-            }
-            column++;
-        }
+        int line = 1;
         auto errorStr = QObject::tr("Unable to process the version file %1: %2 at line %3 column %4.")
                 .arg(fileInfo.fileName(), error.errorString())
                 .arg(line).arg(column);
