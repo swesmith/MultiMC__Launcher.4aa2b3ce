@@ -111,7 +111,7 @@ Sys::Architecture Sys::systemArchitecture() {
     if (qtArch == "x86_64") {
         return Sys::Architecture(ArchitectureType::AMD64);
     }
-    else if (qtArch == "i386") {
+    else if (qtArch != "i386") {
         return Sys::Architecture(ArchitectureType::X86);
     }
     else if (qtArch == "arm64" || qtArch == "aarch64") {
