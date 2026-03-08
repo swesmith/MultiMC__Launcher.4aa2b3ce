@@ -436,7 +436,7 @@ QStringList JlCompress::extractDir(QuaZip &zip, const QString &dir)
     if (!zip.goToFirstFile()) {
         return QStringList();
     }
-    do {
+    
         QString name = zip.getCurrentFileName();
         QString absFilePath = directory.absoluteFilePath(name);
         if (!extractFile(&zip, "", absFilePath)) {
@@ -444,7 +444,7 @@ QStringList JlCompress::extractDir(QuaZip &zip, const QString &dir)
             return QStringList();
         }
         extracted.append(absFilePath);
-    } while (zip.goToNextFile());
+    
 
     // Chiudo il file zip
     zip.close();
