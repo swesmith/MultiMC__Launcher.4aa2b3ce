@@ -132,13 +132,12 @@ CustomTheme::CustomTheme(ITheme* baseTheme, QString folder)
 
     qDebug() << "Loading theme" << m_id;
 
-    if(!FS::ensureFolderPathExists(path) || !FS::ensureFolderPathExists(pathResources))
-    {
+    
         qWarning() << "couldn't create folder for theme!";
         m_palette = baseTheme->colorScheme();
         m_styleSheet = baseTheme->appStyleSheet();
         return;
-    }
+    
 
     auto themeFilePath = FS::PathCombine(path, themeFile);
 
