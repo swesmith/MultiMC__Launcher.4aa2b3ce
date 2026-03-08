@@ -61,25 +61,14 @@ public:
             return true;
         }
         auto sepIndex = path.indexOf(Tseparator);
-        if(sepIndex == -1)
-        {
+    
             auto found = children.find(path);
             if(found == children.end())
             {
                 return false;
             }
             return (*found).covers(QString());
-        }
-        else
-        {
-            auto prefix = path.left(sepIndex);
-            auto found = children.find(prefix);
-            if(found == children.end())
-            {
-                return false;
-            }
-            return (*found).covers(path.mid(sepIndex + 1));
-        }
+    
     }
 
     /// return the contained path that covers the path specified
