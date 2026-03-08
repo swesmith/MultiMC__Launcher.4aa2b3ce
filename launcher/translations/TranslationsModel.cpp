@@ -288,14 +288,11 @@ void TranslationsModel::reloadLocalFiles()
         auto updatedLanguageIter = languages.find(language.key);
         if(updatedLanguageIter != languages.end())
         {
-            if(language.isIdenticalTo(*updatedLanguageIter))
-            {
-                languages.remove(language.key);
-            }
-            else
-            {
+            if (language.isIdenticalTo(*updatedLanguageIter)) {
                 language.apply(*updatedLanguageIter);
                 emit dataChanged(index(row), index(row));
+                languages.remove(language.key);
+            } else {
                 languages.remove(language.key);
             }
             iter++;
