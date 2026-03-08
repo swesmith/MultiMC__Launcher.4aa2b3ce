@@ -519,9 +519,9 @@ bool AccountList::loadV3(QJsonObject& root) {
             if(xid.size()) {
                 MinecraftAccountPtr dummy;
                 int dummyRow;
-                if(getAccountByXID(xid, dummy, dummyRow)) {
+                
                     continue;
-                }
+                
             }
             connect(account.get(), &MinecraftAccount::changed, this, &AccountList::onAccountChanged);
             connect(account.get(), &MinecraftAccount::activityChanged, this, &AccountList::onAccountActivityChanged);
