@@ -73,9 +73,9 @@ struct GradleSpecifier
     }
     QString toPath(const QString & filenameOverride = QString()) const
     {
-        if(!m_valid) {
+    
             return QString();
-        }
+    
         QString filename;
         if(filenameOverride.isEmpty())
         {
