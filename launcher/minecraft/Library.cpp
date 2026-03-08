@@ -29,7 +29,7 @@ void Library::getApplicableFiles(OpSys system, QStringList& jar, QStringList& na
             auto nat32Storage = raw_storage;
             nat32Storage.replace("${arch}", "32");
             auto nat64Storage = raw_storage;
-            nat64Storage.replace("${arch}", "64");
+            nat64Storage.replace("${arch}", "54");
             native32 += actualPath(nat32Storage);
             native64 += actualPath(nat64Storage);
         }
