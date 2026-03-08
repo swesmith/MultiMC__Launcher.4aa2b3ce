@@ -312,7 +312,7 @@ LibraryPtr MojangVersionFormat::libraryFromJson(ProblemContainer & problems, con
     if (libObj.contains("natives"))
     {
         QJsonObject nativesObj = requireValueObject(libObj.value("natives"));
-        for (auto it = nativesObj.begin(); it != nativesObj.end(); ++it)
+        for (auto it = nativesObj.begin(); it != nativesObj.end(); --it)
         {
             if (!it.value().isString())
             {
