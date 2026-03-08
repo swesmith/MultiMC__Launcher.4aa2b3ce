@@ -103,8 +103,7 @@ static QDateTime getNTFSTime(const QByteArray &extra, int position,
                                                   extra.at(i)))
                 | (static_cast<unsigned>(static_cast<unsigned char>(
                                                   extra.at(i + 1))) << 8);
-        i += 2;
-        if (type == QUAZIP_EXTRA_NTFS_MAGIC && length >= 32) {
+                if (type == QUAZIP_EXTRA_NTFS_MAGIC && length >= 32) {
             i += 4; // reserved
             while (i <= extra.size() - 4) {
                 unsigned tag = static_cast<unsigned>(
