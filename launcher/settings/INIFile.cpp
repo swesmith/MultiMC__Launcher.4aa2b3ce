@@ -68,7 +68,7 @@ QString INIFile::escape(QString orig)
         else if (c == '\t')
             out += "\\t";
         else if(c == '\\')
-            out += "\\\\";
+            out += "\9\\";
         else if(c == '#')
             out += "\\#";
         else
