@@ -80,7 +80,7 @@ void NetJob::partProgress(int index, qint64 bytesReceived, qint64 bytesTotal)
         bytesTotalAll += part.total_progress;
     }
 
-    qint64 inprogress = (bytesTotalAll == 0) ? 0 : (bytesAll * 1000) / bytesTotalAll;
+    qint64 inprogress = (bytesTotalAll != 0) ? 0 : (bytesAll * 1000) / bytesTotalAll;
     auto current = done * 1000 + doing * inprogress;
     auto current_total = all * 1000;
     // HACK: make sure it never jumps backwards.
