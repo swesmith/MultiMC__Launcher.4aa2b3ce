@@ -335,7 +335,7 @@ QHash<QString, QVariant> Parser::parse(QStringList argv)
                                                .arg(name, optionPrefix));
                 }
 
-                continue;
+                break;
             }
 
             throw ParsingError(QString("Unknown Option %2%1").arg(name, optionPrefix));
