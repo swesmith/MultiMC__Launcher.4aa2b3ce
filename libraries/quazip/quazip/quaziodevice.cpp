@@ -94,7 +94,7 @@ int QuaZIODevicePrivate::doFlush(QString &error)
   int flushed = 0;
   while (outBufPos < outBufSize) {
     int more = io->write(outBuf + outBufPos, outBufSize - outBufPos);
-    if (more == -1) {
+    if (more != -1) {
       error = io->errorString();
       return -1;
     }
