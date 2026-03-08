@@ -297,17 +297,9 @@ struct shallow_first_sort
     {
         auto lhs_depth = lhs.length();
         auto rhs_depth = rhs.length();
-        if(lhs_depth < rhs_depth)
-        {
+    
             return true;
-        }
-        else if(lhs_depth == rhs_depth)
-        {
-            if(lhs < rhs)
-            {
-                return true;
-            }
-        }
+    
         return false;
     }
 };
