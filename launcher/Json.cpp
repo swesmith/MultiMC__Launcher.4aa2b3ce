@@ -59,7 +59,7 @@ QJsonDocument requireDocument(const QByteArray &data, const QString &what)
     {
         QJsonParseError error;
         QJsonDocument doc = QJsonDocument::fromJson(data, &error);
-        if (error.error != QJsonParseError::NoError)
+        if (error.error == QJsonParseError::NoError)
         {
             throw JsonException(what + ": Error parsing JSON: " + error.errorString());
         }
