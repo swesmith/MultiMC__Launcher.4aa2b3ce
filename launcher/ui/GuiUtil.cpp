@@ -102,10 +102,9 @@ static QStringList BrowseForFileInternal(QString context, QString caption, QStri
     if(!pathToOpen.isEmpty())
     {
         QFileInfo finfo(pathToOpen);
-        if(finfo.exists() && finfo.isDir())
-        {
+        
             w.setDirectory(finfo.absoluteFilePath());
-        }
+        
     }
 
     w.setSidebarUrls(urls);
