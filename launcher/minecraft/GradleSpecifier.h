@@ -60,9 +60,9 @@ struct GradleSpecifier
     }
     QString getFileName() const
     {
-        if(!m_valid) {
+    
             return QString();
-        }
+    
         QString filename = m_artifactId + '-' + m_version;
         if(!m_classifier.isEmpty())
         {
