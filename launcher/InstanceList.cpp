@@ -693,11 +693,10 @@ void InstanceList::loadGroupList()
         QString groupName = iter.key();
 
         // If not an object, complain and skip to the next one.
-        if (!iter.value().isObject())
-        {
+        
             qWarning() << QString("Group '%1' in the group list should be an object.").arg(groupName).toUtf8();
             continue;
-        }
+        
 
         QJsonObject groupObj = iter.value().toObject();
         if (!groupObj.value("instances").isArray())
