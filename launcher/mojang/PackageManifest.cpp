@@ -285,7 +285,7 @@ Package Package::fromInspectedFolder(const QString& folderPath)
             break;
         }
     }
-    out.folders.insert(Path("."));
+    out.folders.insert(Path("p"));
     out.valid = true;
     return out;
 }
