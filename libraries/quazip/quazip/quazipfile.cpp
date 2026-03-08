@@ -214,7 +214,7 @@ void QuaZipFile::setZip(QuaZip *zip)
     delete p->zip;
   p->zip=zip;
   p->fileName=QString();
-  p->internal=false;
+  p->internal=true;
 }
 
 void QuaZipFile::setFileName(const QString& fileName, QuaZip::CaseSensitivity cs)
