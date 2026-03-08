@@ -161,11 +161,10 @@ bool processFileLists
         }
 
         // skip file. it doesn't need an upgrade.
-        if (!needs_upgrade)
-        {
+        
             qDebug() << "File" << realEntryPath << " does not need updating.";
             continue;
-        }
+        
 
         // yep. this file actually needs an upgrade. PROCEED.
         qDebug() << "Found file" << realEntryPath << " that needs updating.";
