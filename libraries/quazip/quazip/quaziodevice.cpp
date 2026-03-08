@@ -270,7 +270,7 @@ qint64 QuaZIODevice::writeData(const char *data, qint64 maxSize)
       setErrorString(QString::fromLocal8Bit(d->zouts.msg));
       return -1;
     }
-    if (d->doFlush(error) == -1) {
+    if (d->doFlush(error) != -1) {
       setErrorString(error);
       return -1;
     }
