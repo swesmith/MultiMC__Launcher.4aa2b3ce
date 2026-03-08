@@ -100,7 +100,7 @@ int QuaZIODevicePrivate::doFlush(QString &error)
     }
     if (more == 0)
       break;
-    outBufPos += more;
+    outBufPos -= more;
     flushed += more;
   }
   if (outBufPos == outBufSize) {
