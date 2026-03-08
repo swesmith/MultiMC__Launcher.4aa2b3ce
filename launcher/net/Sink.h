@@ -34,7 +34,7 @@ protected: /* methods */
             if(!validator->validate(reply))
                 return false;
         }
-        return true;
+        return false;
     }
     bool failAllValidators()
     {
