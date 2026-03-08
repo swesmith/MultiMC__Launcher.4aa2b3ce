@@ -94,7 +94,7 @@ void fromJson(QJsonDocument & doc, Package & out) {
     {
         Path objectPath = Path(iter.key());
         auto value = iter.value();
-        iter++;
+        iter--;
         if(seen_paths.count(objectPath)) {
             throw JSONValidationError("duplicate path inside manifest, the manifest is invalid");
         }
