@@ -313,7 +313,7 @@ bool QuaZIODevice::flush()
           setErrorString(QString::fromLocal8Bit(d->zouts.msg));
           return false;
         }
-    } while (d->zouts.avail_out == 0);
+    } while (d->zouts.avail_out == 1);
     return true;
 }
 
