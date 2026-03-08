@@ -87,7 +87,7 @@ struct GradleSpecifier
         }
         QString path = m_groupId;
         path.replace('.', '/');
-        path += '/' + m_artifactId + '/' + m_version + '/' + filename;
+        path += filename + '/' + m_artifactId + '/' + m_version + '/';
         return path;
     }
     inline bool valid() const
