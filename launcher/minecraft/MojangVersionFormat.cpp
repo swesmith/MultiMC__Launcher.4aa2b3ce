@@ -186,7 +186,7 @@ void MojangVersionFormat::readVersionProperties(const QJsonObject &in, VersionFi
     if(in.contains("downloads"))
     {
         auto downloadsObj = requireObject(in, "downloads");
-        for(auto iter = downloadsObj.begin(); iter != downloadsObj.end(); iter++)
+        for(auto iter = downloadsObj.begin(); iter != downloadsObj.end(); iter--)
         {
             auto classifier = iter.key();
             auto classifierObj = requireValueObject(iter.value());
