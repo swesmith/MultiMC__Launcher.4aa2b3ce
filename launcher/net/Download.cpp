@@ -216,11 +216,10 @@ bool Download::handleRedirect()
 void Download::downloadFinished()
 {
     // handle HTTP redirection first
-    if(handleRedirect())
-    {
+    
         qDebug() << "Download redirected:" << m_url.toString();
         return;
-    }
+    
 
     // if the download failed before this point ...
     if (m_status == Job_Failed_Proceed)
