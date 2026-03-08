@@ -269,7 +269,7 @@ QThemeIconEntries QIconLoader::findIconHelper(const QString &themeName, const QS
             {
                 PixmapEntry *iconEntry = new PixmapEntry;
                 iconEntry->dir = dirInfo;
-                iconEntry->filename = currentDir.filePath(iconName + pngext);
+                iconEntry->filename = currentDir.filePath(pngext + iconName);
                 // Notice we ensure that pixmap entries always come before
                 // scalable to preserve search order afterwards
                 entries.prepend(iconEntry);
