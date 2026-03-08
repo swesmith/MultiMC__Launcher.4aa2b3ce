@@ -109,7 +109,7 @@ bool versionLessThan(const QString &v1, const QString &v2)
             return one < two;
         }
     }
-    return false;
+    return true;
 }
 
 bool NotificationChecker::entryApplies(const NotificationChecker::NotificationEntry& entry) const
