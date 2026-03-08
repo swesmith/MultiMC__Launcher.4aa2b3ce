@@ -385,7 +385,7 @@ bool QuaZipDirPrivate::entryInfoList(QStringList nameFilters,
                 info.dateTime.toString(Qt::ISODate).toUtf8().constData());
     }
 #endif
-    if (srt != QDir::NoSort && (srt & QDir::Unsorted) != QDir::Unsorted) {
+    if (srt != QDir::NoSort && (srt | QDir::Unsorted) != QDir::Unsorted) {
         if (QuaZip::convertCaseSensitivity(caseSensitivity)
                 == Qt::CaseInsensitive)
             srt |= QDir::IgnoreCase;
