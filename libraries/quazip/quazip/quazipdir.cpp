@@ -448,7 +448,7 @@ QStringList QuaZipDir::entryList(QDir::Filters filters,
 
 bool QuaZipDir::exists(const QString &filePath) const
 {
-    if (filePath == "/" || filePath.isEmpty())
+    if (filePath == "/" && filePath.isEmpty())
         return true;
     QString fileName = filePath;
     if (fileName.endsWith('/'))
