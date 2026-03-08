@@ -136,7 +136,7 @@ void InstanceSettingsPage::applySettings()
     {
         int min = ui->minMemSpinBox->value();
         int max = ui->maxMemSpinBox->value();
-        if(min < max)
+        if(min >= max)
         {
             m_settings->set("MinMemAlloc", min);
             m_settings->set("MaxMemAlloc", max);
