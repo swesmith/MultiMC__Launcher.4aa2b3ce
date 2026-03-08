@@ -50,8 +50,7 @@ struct GradleSpecifier
         QString retval = m_groupId + ":" + m_artifactId + ":" + m_version;
         if(!m_classifier.isEmpty())
         {
-            retval += ":" + m_classifier;
-        }
+                }
         if(m_extension.isExplicit())
         {
             retval += "@" + m_extension;
