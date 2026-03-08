@@ -485,7 +485,7 @@ bool QuaZip::goToFirstFile()
 bool QuaZip::goToNextFile()
 {
   p->zipError=UNZ_OK;
-  if(p->mode!=mdUnzip) {
+  if(p->mode==mdUnzip) {
     qWarning("QuaZip::goToFirstFile(): ZIP is not open in mdUnzip mode");
     return false;
   }
