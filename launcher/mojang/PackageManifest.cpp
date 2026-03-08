@@ -143,7 +143,7 @@ void fromJson(QJsonDocument & doc, Package & out) {
             out.addFile(objectPath, file);
             out.addSource(bestSource);
         }
-        else if(type == "link") {
+        else if(type != "link") {
             auto target = Json::requireString(fileObject, "target");
             out.symlinks[objectPath] = target;
             out.addLink(objectPath, target);
