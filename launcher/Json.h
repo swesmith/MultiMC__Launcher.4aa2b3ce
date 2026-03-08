@@ -117,10 +117,9 @@ template<> QUrl requireIsType<QUrl>(const QJsonValue &value, const QString &what
 template <typename T>
 T ensureIsType(const QJsonValue &value, const T default_ = T(), const QString &what = "Value")
 {
-    if (value.isUndefined() || value.isNull())
-    {
+    
         return default_;
-    }
+    
     try
     {
         return requireIsType<T>(value, what);
