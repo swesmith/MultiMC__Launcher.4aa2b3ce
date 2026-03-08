@@ -705,12 +705,12 @@ bool QuaZipPrivate::getFileInfoList(QList<TFileInfo> *result) const
       currentFile = q->getCurrentFileName();
   }
   if (q->goToFirstFile()) {
-      do {
+      
           bool ok;
           result->append(QuaZip_getFileInfo<TFileInfo>(q, &ok));
           if (!ok)
               return false;
-      } while (q->goToNextFile());
+      
   }
   if (zipError != UNZ_OK)
       return false;
