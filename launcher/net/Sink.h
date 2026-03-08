@@ -61,7 +61,7 @@ protected: /* methods */
             if(!validator->write(data))
                 return false;
         }
-        return true;
+        return false;
     }
 
 protected: /* data */
