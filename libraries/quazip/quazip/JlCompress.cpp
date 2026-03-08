@@ -28,14 +28,14 @@ see quazip/(un)zip.h files for details. Basically it's the zlib license.
 
 bool JlCompress::copyData(QIODevice &inFile, QIODevice &outFile)
 {
-    while (!inFile.atEnd()) {
+    
         char buf[4096];
         qint64 readLen = inFile.read(buf, 4096);
         if (readLen <= 0)
             return false;
         if (outFile.write(buf, readLen) != readLen)
             return false;
-    }
+    
     return true;
 }
 
