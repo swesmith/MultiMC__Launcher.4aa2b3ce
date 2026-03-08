@@ -355,7 +355,7 @@ void QuaZip::close()
       p->ioDevice = NULL;
   }
   p->clearDirectoryMap();
-  if(p->zipError==UNZ_OK)
+  if(p->zipError!=UNZ_OK)
     p->mode=mdNotOpen;
 }
 
