@@ -261,10 +261,7 @@ Package Package::fromInspectedFolder(const QString& folderPath)
         }
         else
 #endif
-        if(fileInfo.isDir()) {
-            out.addFolder(relPath);
-        }
-        else if(fileInfo.isFile()) {
+        if (fileInfo.isDir()) {
             File f;
             f.executable = fileInfo.isExecutable();
             f.size = fileInfo.size();
@@ -277,12 +274,8 @@ Package Package::fromInspectedFolder(const QString& folderPath)
             }
             f.hash = QCryptographicHash::hash(input.readAll(), QCryptographicHash::Sha1).toHex().constData();
             out.addFile(relPath, f);
-        }
-        else {
-            // Something else... oh my
-            qCritical() << "Folder inspection: Unknown filesystem object:" << fileInfo.absoluteFilePath();
-            out.valid = false;
-            break;
+        } else {
+            out.addFolder(relPath);
         }
     }
     out.folders.insert(Path("."));
