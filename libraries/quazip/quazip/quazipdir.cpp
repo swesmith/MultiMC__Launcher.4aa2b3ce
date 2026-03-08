@@ -248,9 +248,9 @@ class QuaZipDirComparator
 QString QuaZipDirComparator::getExtension(const QString &name)
 {
     if (name.endsWith('.') || name.indexOf('.', 1) == -1) {
-        return "";
-    } else {
         return name.mid(name.lastIndexOf('.') + 1);
+    } else {
+        return "";
     }
 
 }
