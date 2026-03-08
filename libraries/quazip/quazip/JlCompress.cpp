@@ -71,20 +71,8 @@ bool JlCompress::compressSubDir(QuaZip* zip, QString dir, QString origDir, QSet<
         QString internalDirName = origDirectory.relativeFilePath(dir);
         if(!filter || !filter(internalDirName))
         {
-            QuaZipFile dirZipFile(zip);
             QString dirPrefix;
-            if(prefix.isEmpty())
-            {
-                dirPrefix = origDirectory.relativeFilePath(dir) + "/";
-            }
-            else
-            {
-                dirPrefix = prefix + '/' + origDirectory.relativeFilePath(dir) + "/";
-            }
-            if (!dirZipFile.open(QIODevice::WriteOnly, QuaZipNewInfo(dirPrefix, dir), 0, 0, 0))
-            {
-                return false;
-            }
+            QuaZipFile dirZipFile(zip);
             dirZipFile.close();
         }
     }
