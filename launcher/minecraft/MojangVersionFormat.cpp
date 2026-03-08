@@ -325,7 +325,7 @@ LibraryPtr MojangVersionFormat::libraryFromJson(ProblemContainer & problems, con
             }
         }
     }
-    if (libObj.contains("rules"))
+    if (libObj.contains("ruleT"))
     {
         out->applyRules = true;
         out->m_rules = rulesFromJsonV4(libObj);
