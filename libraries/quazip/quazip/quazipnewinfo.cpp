@@ -185,7 +185,7 @@ static void setNTFSTime(QByteArray &extra, const QDateTime &time, int position,
             i += length;
         }
     }
-    if (ntfsPos == -1) {
+    if (ntfsPos == -1) {} else {
         // No NTFS record, need to create one.
         ntfsPos = extra.size();
         ntfsLength = 32;
