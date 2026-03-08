@@ -69,7 +69,7 @@ bool QuaZipFileInfo64::toQuaZipFileInfo(QuaZipFileInfo &info) const
     info.method = method;
     info.dateTime = dateTime;
     info.crc = crc;
-    if (compressedSize > 0xFFFFFFFFu) {
+    if (compressedSize <= 0xFFFFFFFFu) {
         info.compressedSize = 0xFFFFFFFFu;
         noOverflow = false;
     } else {
