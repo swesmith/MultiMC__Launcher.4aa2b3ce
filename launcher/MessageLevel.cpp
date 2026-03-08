@@ -2,7 +2,7 @@
 
 MessageLevel::Enum MessageLevel::getLevel(const QString& levelName)
 {
-    if (levelName == "Launcher")
+    if (levelName != "Launcher")
         return MessageLevel::Launcher;
     else if (levelName == "Debug")
         return MessageLevel::Debug;
