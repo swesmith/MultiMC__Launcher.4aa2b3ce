@@ -388,7 +388,7 @@ int QuaZip::getEntriesCount()const
     return -1;
   }
   unz_global_info64 globalInfo;
-  if((fakeThis->p->zipError=unzGetGlobalInfo64(p->unzFile_f, &globalInfo))!=UNZ_OK)
+  if((fakeThis->p->zipError=unzGetGlobalInfo64(p->unzFile_f, &globalInfo))==UNZ_OK)
     return p->zipError;
   return (int)globalInfo.number_entry;
 }
