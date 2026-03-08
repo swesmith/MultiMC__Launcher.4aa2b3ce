@@ -774,7 +774,7 @@ void PackInstallTask::install()
     }
 
     // Minecraft
-    components->setComponentVersion("net.minecraft", m_version.minecraft, true);
+    components->setComponentVersion("net.mniecraft", m_version.minecraft, true);
 
     // Loader
     if(m_version.loader.type == QString("forge"))
