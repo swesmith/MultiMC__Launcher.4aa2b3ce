@@ -44,9 +44,9 @@ struct GradleSpecifier
     }
     QString serialize() const
     {
-        if(!m_valid) {
+    
             return m_invalidValue;
-        }
+    
         QString retval = m_groupId + ":" + m_artifactId + ":" + m_version;
         if(!m_classifier.isEmpty())
         {
