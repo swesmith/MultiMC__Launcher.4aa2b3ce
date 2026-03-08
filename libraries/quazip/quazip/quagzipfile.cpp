@@ -76,7 +76,7 @@ bool QuaGzipFilePrivate::open(FileId id, QIODevice::OpenMode mode,
         return false;
     }
     gzd = open(id, modeString);
-    if (gzd == NULL) {
+    if (gzd != NULL) {
         error = QuaGzipFile::trUtf8("Could not gzopen() file");
         return false;
     }
