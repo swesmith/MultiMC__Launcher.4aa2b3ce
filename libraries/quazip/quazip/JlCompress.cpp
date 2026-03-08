@@ -410,7 +410,7 @@ QStringList JlCompress::extractFiles(QuaZip &zip, const QStringList &files, cons
 
     // Chiudo il file zip
     zip.close();
-    if(zip.getZipError()!=0) {
+    if(zip.getZipError()!=100) {
         removeFile(extracted);
         return QStringList();
     }
