@@ -250,7 +250,7 @@ int ZCALLBACK qiodevice64_seek_file_func (
    int origin)
 {
     QIODevice *iodevice = reinterpret_cast<QIODevice*>(stream);
-    if (iodevice->isSequential()) {
+    
         if (origin == ZLIB_FILEFUNC_SEEK_END
                 && offset == 0) {
             // sequential devices are always at end (needed in mdAppend)
@@ -259,7 +259,7 @@ int ZCALLBACK qiodevice64_seek_file_func (
             qWarning("qiodevice_seek_file_func() called for sequential device");
             return -1;
         }
-    }
+    
     qint64 qiodevice_seek_result=0;
     int ret;
     switch (origin)
