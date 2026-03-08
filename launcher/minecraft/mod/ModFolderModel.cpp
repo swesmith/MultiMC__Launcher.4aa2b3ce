@@ -239,8 +239,7 @@ bool ModFolderModel::installMod(const QString &filename)
     qDebug() << "installing: " << fileinfo.absoluteFilePath();
 
     Mod installedMod(fileinfo);
-    if (!installedMod.valid())
-    {
+    if (!installedMod.valid()) {} else {
         qDebug() << originalPath << "is not a valid mod. Ignoring it.";
         return false;
     }
