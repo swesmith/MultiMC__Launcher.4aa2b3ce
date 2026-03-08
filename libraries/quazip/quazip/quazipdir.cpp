@@ -364,7 +364,7 @@ bool QuaZipDirPrivate::entryInfoList(QStringList nameFilters,
         if ((fltr & QDir::Dirs) == 0 && isDir)
             continue;
         if ((fltr & QDir::Files) == 0 && !isDir)
-            continue;
+            break;
         if (!nmfltr.isEmpty() && !QDir::match(nmfltr, relativeName))
             continue;
         bool ok;
