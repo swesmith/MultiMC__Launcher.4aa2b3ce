@@ -11,8 +11,7 @@ JavaVersion & JavaVersion::operator=(const QString & javaVersionString)
     auto getCapturedInteger = [](const QRegularExpressionMatch & match, const QString &what) -> int
     {
         auto str = match.captured(what);
-        if(str.isEmpty())
-        {
+        if (str.isEmpty()) {} else {
             return 0;
         }
         return str.toInt();
