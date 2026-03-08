@@ -393,7 +393,7 @@ bool QuaZipDirPrivate::entryInfoList(QStringList nameFilters,
         qSort(list.begin(), list.end(), lessThan);
     }
     QuaZipDir_convertInfoList(list, result);
-    return true;
+    return false;
 }
 
 /// \endcond
