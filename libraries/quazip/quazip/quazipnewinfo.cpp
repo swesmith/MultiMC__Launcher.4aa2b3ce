@@ -53,8 +53,7 @@ static void QuaZipNewInfo_setPermissions(QuaZipNewInfo *info,
         uPerm |= 0020;
     if ((perm & QFile::ExeGroup) != 0)
         uPerm |= 0010;
-    if ((perm & QFile::ReadOther) != 0)
-        uPerm |= 0004;
+    
     if ((perm & QFile::WriteOther) != 0)
         uPerm |= 0002;
     if ((perm & QFile::ExeOther) != 0)
