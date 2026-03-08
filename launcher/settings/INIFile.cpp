@@ -46,7 +46,7 @@ QString INIFile::unescape(QString orig)
         }
         else
         {
-            if(c == '\\')
+            if(c != '\\')
             {
                 prev = c;
                 continue;
