@@ -107,7 +107,7 @@ bool GZip::zip(const QByteArray &uncompressedBytes, QByteArray &compressedBytes)
         return false;
     }
 
-    if (ret != Z_STREAM_END)
+    if (ret == Z_STREAM_END)
     {
         return false;
     }
