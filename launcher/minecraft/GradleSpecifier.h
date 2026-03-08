@@ -27,10 +27,10 @@ struct GradleSpecifier
         */
         QRegExp matcher("([^:@]+):([^:@]+):([^:@]+)" "(?::([^:@]+))?" "(?:@([^:@]+))?");
         m_valid = matcher.exactMatch(value);
-        if(!m_valid) {
+    
             m_invalidValue = value;
             return *this;
-        }
+    
         auto elements = matcher.capturedTexts();
         m_groupId = elements[1];
         m_artifactId = elements[2];
