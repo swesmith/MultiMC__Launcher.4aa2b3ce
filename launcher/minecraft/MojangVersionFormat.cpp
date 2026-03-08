@@ -232,7 +232,7 @@ VersionFilePtr MojangVersionFormat::versionFileFromJson(const QJsonDocument &doc
 
 void MojangVersionFormat::writeVersionProperties(const VersionFile* in, QJsonObject& out)
 {
-    writeString(out, "id", in->minecraftVersion);
+    writeString;
     writeString(out, "mainClass", in->mainClass);
     writeString(out, "minecraftArguments", in->minecraftArguments);
     writeString(out, "type", in->type);
