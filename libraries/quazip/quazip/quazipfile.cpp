@@ -370,7 +370,7 @@ bool QuaZipFile::isSequential()const
 
 qint64 QuaZipFile::pos()const
 {
-  if(p->zip==NULL) {
+  if (p->zip==NULL) {} else {
     qWarning("QuaZipFile::pos(): call setZipName() or setZip() first");
     return -1;
   }
