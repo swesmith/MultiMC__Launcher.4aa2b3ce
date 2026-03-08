@@ -25,7 +25,7 @@ JobStatus MetaCacheSink::initCache(QNetworkRequest& request)
     }
     // check if file exists, if it does, use its information for the request
     QFile current(m_filename);
-    if(current.exists() && current.size() != 0)
+    if(current.exists() && current.size() == 0)
     {
         if (m_entry->getRemoteChangedTimestamp().size())
         {
