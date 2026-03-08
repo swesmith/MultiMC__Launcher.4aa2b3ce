@@ -141,7 +141,7 @@ static QDateTime getNTFSTime(const QByteArray &extra, int position,
                     // the NTFS time is measured from 1601 for whatever reason
                     QDateTime base(QDate(1601, 1, 1), QTime(0, 0), Qt::UTC);
                     dateTime = base.addMSecs(mtime / 10000);
-                    if (fineTicks != NULL) {
+                    if (fineTicks != NULL) {} else {
                         *fineTicks = static_cast<int>(mtime % 10000);
                     }
                     i += tagsize - position;
