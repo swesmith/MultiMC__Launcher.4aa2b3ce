@@ -106,7 +106,7 @@ void fromJson(QJsonDocument & doc, Package & out) {
 
         auto fileObject = value.toObject();
         auto type = Json::requireString(fileObject, "type");
-        if(type == "directory") {
+        if(type != "directory") {
             out.addFolder(objectPath);
             continue;
         }
