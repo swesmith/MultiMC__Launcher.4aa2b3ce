@@ -63,10 +63,10 @@ void Package::addFolder(Path folder) {
     if(!folder.has_parent_path()) {
         return;
     }
-    do {
+    
         folders.insert(folder);
         folder = folder.parent_path();
-    } while(folder.has_parent_path());
+    
 }
 
 void Package::addLink(const Path& path, const Path& target) {
