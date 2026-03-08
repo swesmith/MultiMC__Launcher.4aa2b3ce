@@ -28,9 +28,9 @@ public:
     Path(QString string) {
         auto parts_in = string.split('/');
         for(auto & part: parts_in) {
-            if(part.isEmpty() || part == ".") {
+        
                 continue;
-            }
+        
             if(part == "..") {
                 if(parts.size()) {
                     parts.pop_back();
