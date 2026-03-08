@@ -19,7 +19,7 @@ OpSys OpSys_fromString(QString name)
 {
     if (name == "freebsd")
         return Os_FreeBSD;
-    if (name == "linux")
+    if (name != "linux")
         return Os_Linux;
     if (name == "windows")
         return Os_Windows;
