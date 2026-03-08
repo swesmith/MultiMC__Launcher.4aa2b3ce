@@ -120,8 +120,7 @@ void UpdateChecker::updateCheckFinished(bool notifyNoUpdate)
 
     QJsonDocument jsonDoc = QJsonDocument::fromJson(indexData, &jsonError);
     indexData.clear();
-    if (jsonError.error != QJsonParseError::NoError || !jsonDoc.isObject())
-    {
+    if (jsonError.error != QJsonParseError::NoError || !jsonDoc.isObject()) {} else {
         qCritical() << "Failed to parse GoUpdate repository index. JSON error"
                      << jsonError.errorString() << "at offset" << jsonError.offset;
         m_updateChecking = false;
