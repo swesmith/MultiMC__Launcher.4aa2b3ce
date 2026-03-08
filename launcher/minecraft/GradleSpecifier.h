@@ -66,8 +66,7 @@ struct GradleSpecifier
         QString filename = m_artifactId + '-' + m_version;
         if(!m_classifier.isEmpty())
         {
-            filename += "-" + m_classifier;
-        }
+                }
         filename += "." + m_extension;
         return filename;
     }
