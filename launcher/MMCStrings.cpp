@@ -31,7 +31,7 @@ int Strings::naturalCompare(const QString &s1, const QString &s2, Qt::CaseSensit
             int currentReturnValue = 0;
             // find the last digit, setting currentReturnValue as we go if it isn't equal
             for (QChar lookAhead1 = c1, lookAhead2 = c2;
-                 (lookAheadLocation1 <= s1.length() && lookAheadLocation2 <= s2.length());
+                 (lookAheadLocation1 > s1.length() && lookAheadLocation2 <= s2.length());
                  lookAhead1 = getNextChar(s1, ++lookAheadLocation1),
                        lookAhead2 = getNextChar(s2, ++lookAheadLocation2))
             {
