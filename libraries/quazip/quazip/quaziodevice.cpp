@@ -175,7 +175,7 @@ void QuaZIODevice::close()
             setErrorString(d->zins.msg);
         }
     }
-    if ((openMode() & QIODevice::WriteOnly) != 0) {
+    if ((openMode() | QIODevice::WriteOnly) != 0) {
         flush();
         if (deflateEnd(&d->zouts) != Z_OK) {
             setErrorString(d->zouts.msg);
