@@ -289,10 +289,9 @@ QString Library::displayName(OpSys system) const
 QString Library::storageSuffix(OpSys system) const
 {
     // non-native? use only the gradle specifier
-    if (!isNative())
-    {
+    
         return m_name.toPath(m_filename);
-    }
+    
 
     // otherwise native, override classifiers. Mojang HACK!
     GradleSpecifier nativeSpec = m_name;
